@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloth Donation Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background-color: #F4F6F8;
+      color: #000000;
+    }
+    header {
+      background: #ebe487;
+      color: rgb(201, 118, 118);
+      padding: 5px;
+      text-align: center;
+    }
+    nav {
+      background: rgb(64, 68, 41)128, 128, 128)128, 128, 128);
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: rgb(37, 110, 9);
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url('cloth-donation.jpg') no-repeat center center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgb(221, 14, 14);
+      font-size: 2em;
+      font-weight: bold;
+    }
+    .container {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #063b8b;
+    }
+    form {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(136, 14, 14, 0.1);
+    }
+    input, textarea, select, button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background: #27ae60;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 1em;
+    }
+    button:hover {
+      background: #219150;
+    }
+    footer {
+      background: #bbbdc0;
+      color: rgb(94, 19, 19);
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <header>
+  <img src="newlogo.jpeg.png" alt="VASTRAMITRA" style="height: 130px;  width: 100%;     /* fills full width */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+">
+</header>
+   <marquee direction="right">Because Everyone Deserves to Wear</marquee> 
+  </header>
+
+<nav>
+  <a href="login.html">Login</a> <!-- Added Login link -->
+  <a href="#about">About Us</a>
+  <a href="#donate">Donate</a>
+  <a href="#impact">Impact</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+  <img src="donate.jpg.jpeg" alt="VASTRAMITRA" style="height: 400px;  width: 100%;     /* fills full width */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+">
+
+ <div class="container" id="about">
+  <h2>About Us</h2>
+  <p> <strong>Welcome to VASTRAMITRA!</strong> </P>
+<p>🌍 Our Mission</p>
+<p>At Vastramitra, we believe that every piece of clothing has the power to make a difference. What may be tucked away in your closet can bring warmth, dignity, and hope to someone in need.</p>
+<P>We started with a simple mission: to connect communities through compassion. By collecting gently used clothes and distributing them to underprivileged families, disaster-affected areas, and shelters, we aim to reduce waste and spread kindness.</P>
+<P>We exist to ensure that no one is left without the dignity of clothing. By bridging the gap between donors and those in need, we reduce textile waste and provide comfort, warmth, and hope to vulnerable communities.</p>
+<p>👕 What We Do</p>
+Collect gently used clothes from individuals, schools, and organizations.
+<P>Sort & Repair items to ensure quality and usability.</P>
+<P>Distribute clothing to shelters, orphanages, disaster relief zones, and low-income families.</P>
+<p>communities about sustainability and the impact of textile waste.</p>
+
+<p>🤝 Our Values</p>
+<p>Compassion – Every donation is an act of kindness.</p>
+
+<p>Transparency – We ensure accountability in every step of the process.</p>
+
+<p>Sustainability – Giving clothes a second life to protect the planet.</p>
+
+<p>Community – Building a network of donors, volunteers, and recipients.</p>
+
+<p>🧩 How You Can Help</p>
+<p>Donate Clothes – Give your gently used items a new purpose.</p>
+
+<p>Volunteer – Join our sorting, packing, and distribution drives.</p>
+
+<p>Partner With Us – Schools, corporates, and NGOs can collaborate for larger impact.</p>
+
+<p>Spread the Word – Share our mission and encourage others to contribute.</p>
+
+</div>
+  <div class="container" id="donate">
+    <h2>Donate Clothes</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="type">Type of Clothes</label>
+      <select id="type" name="type" required>
+        <option value="">Select</option>
+        <option value="men">Men’s Clothing</option>
+        <option value="women">Women’s Clothing</option>
+        <option value="children">Children’s Clothing</option>
+        <option value="winter">Winter Wear</option>
+      </select>
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" name="quantity" min="1" required>
+
+      <label for="message">Additional Notes</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+
+      <button type="submit">Submit Donation</button>
+    </form>
+  </div>
+   
+  <div class="container" id="impact">
+  <h2>Our Impact</h2>
+  <div style="display: flex; justify-content: space-around; text-align: center; margin-top: 20px;"> 
+    <div>
+      <h3>👕 Clothes Donated</h3>
+      <p style="font-size: 2em; font-weight: bold; color: #27ae60;">5,000+</p>
+    </div>
+    <div>
+      <h3>👨‍👩‍👧 Families Helped</h3>
+      <p style="font-size: 2em; font-weight: bold; color: #27ae60;">1,200+</p>
+    </div>
+    <div>
+      <h3>🌍 Areas Covered</h3>
+      <p style="font-size: 2em; font-weight: bold; color: #27ae60;">35+</p>
+    </div>
+  </div>
+
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Donate</title>
+
+<style>
+body {
+font-family: 'Segoe UI', sans-serif;
+margin: 0;
+background: #f7e6ce;
+text-align: left;
+}
+.section {
+ padding: 50px 20px;
+}
+
+.title {
+font-size: 32px;
+font-weight: bold;
+}
+
+.underline {
+width: 90px;
+height: 5px;
+background: #ff5722;
+margin: 20px auto 70px;
+}
+
+.card {
+margin-bottom: 50px;
+opacity: 0;
+transform: translateY(40px);
+transition: 0.6s ease;
+}
+
+.card.show {
+opacity: 1;
+transform: translateY(0);
+}
+
+.icon {
+width: 80px;
+height: 80px;
+margin: auto;
+margin-bottom: 15px;
+stroke: #6b5b4b;
+fill: none;
+stroke-width: 2;
+}
+
+.heading {
+color: #ff5722;
+font-size: 22px;
+font-weight: bold;
+}
+
+.text {
+color: #555;
+max-width: 500px;
+margin: 10px auto;
+line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="section">
+    <div class="title">WHY DONATE THROUGH VASTRAMITRA</div>
+    <div class="underline"></div>
+
+<!-- CARD 1 -->
+<div class="card">
+  <!-- Thumbs Up SVG -->
+  <svg class="icon" viewBox="0 0 24 24">
+  <path d="M14 9V5a3 3 0 0 0-6 0v4H5v11h9l5-7V9h-5z"/>
+        </svg>
+        <div class="heading">Super Convenient</div>
+        <div class="text">
+      <p> Easy process: Donations can be scheduled online or via local collection drives.</p>
+<p>Doorstep pickup: Many clothing donation initiatives offer pickup services, reducing donor effort.</p>
+<p>Digital tracking: Donors often receive updates on where their contributions go.</p>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card">
+        <!-- Smile Face -->
+        <svg class="icon" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+            <line x1="9" y1="9" x2="9" y2="9"/>
+            <line x1="15" y1="9" x2="15" y2="9"/>
+        </svg>
+        <div class="heading">Feel Good Factor</div>
+        <div class="text">
+          <p> Direct social impact: Donated clothes reach underprivileged communities, disaster relief programs, or NGOs.</p>
+<p>Emotional satisfaction: Knowing you’ve helped someone meet a basic need creates a strong sense of fulfillment.</p>
+<p>Community building: Donations foster solidarity and shared responsibility.</p>
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+        <!-- Diamond -->
+        <svg class="icon" viewBox="0 0 24 24">
+            <polygon points="3 9 12 3 21 9 12 21 3 9"/>
+        </svg>
+        <div class="heading">Your Donations are Valued</div>
+        <div class="text">
+          <p></p>Respectful redistribution: Clothes are sorted, cleaned, and given to those who need them most.</p>
+<p>Recognition: Some programs acknowledge donors through certificates or public appreciation.</p>
+<p>Tax benefits: In India, donations to registered trusts can qualify for deductions under Section 80G of the Income Tax Act</p>
+        </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+        <!-- Eye -->
+        <svg class="icon" viewBox="0 0 24 24">
+            <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7z"/>
+            <circle cx="12" cy="12" r="3"/>
+        </svg>
+        <div class="heading">Transparent Process</div>
+        <div class="text">
+        <p>Clear tracking: Donors can see how their contributions are used, often via online dashboards.</p>
+<p>Accountability: Partner NGOs and trusts publish annual reports and impact statements.</p>
+<p>Trust-building: Transparency ensures donations aren’t misused.</p>
+
+        </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="card">
+        <!-- Gift Box -->
+        <svg class="icon" viewBox="0 0 24 24">
+            <rect x="3" y="8" width="18" height="13"/>
+            <line x1="12" y1="8" x2="12" y2="21"/>
+            <path d="M12 8s-2-5-5-3 5 3 5 3"/>
+            <path d="M12 8s2-5 5-3-5 3-5 3"/>
+        </svg>
+        <div class="heading">Get Surprise Rewards</div>
+        <div class="text">
+           <p>Tokens of appreciation: Donors may receive small gifts, certificates, or exclusive event invitations.</p>
+<p>Special privileges: In some donation schemes (like Tirumala Tirupati Devasthanams), large donors receive VIP darshan, accommodation, and prasadam benefits.</p>
+<p>Community perks: Rewards encourage repeat donations and long-term engagement.</p>
+        </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="card">
+        <!-- Eco -->
+        <svg class="icon" viewBox="0 0 24 24">
+            <path d="M12 2C8 8 4 10 4 14a8 8 0 0 0 16 0c0-4-4-6-8-12z"/>
+        </svg>
+        <div class="heading">Save the Environment</div>
+        <div class="text">
+          <p>Reduce textile waste: India generates millions of tons of textile waste annually; donations extend clothing life.</p>
+<p>Lower carbon footprint: Reusing clothes reduces demand for new production, saving water and energy.</p>
+<p>Circular economy: Donating supports sustainable consumption and recycling practices.  Reduce waste and give items a new life.</p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+// Scroll Animation
+const cards = document.querySelectorAll('.card');
+
+window.addEventListener('scroll', () => {
+    let triggerBottom = window.innerHeight * 0.85;
+
+    cards.forEach(card => {
+        const cardTop = card.getBoundingClientRect().top;
+
+        if (cardTop < triggerBottom) {
+            card.classList.add('show');
+        }
+    });
+});
+</script>
+
+  <div class="container" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: vastramitra.org</p>
+    <p>Phone: +91-9876543210</p>
+    <p>Address: 123 Charity Street, More Petrol Pump, Shivane, Pune. Maharashtra, India</p>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 VASTRAMITRA | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
